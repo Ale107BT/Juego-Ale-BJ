@@ -9,6 +9,7 @@ const especiales = ['A', 'J', 'Q', 'K']
 
 const btnPedir = document.querySelector('#btnPedir');
 const btnDetener = document.querySelector('#btnDetener');
+const btnNuevo = document.querySelector('#btnNuevo');
 let puntosJugador = 0;
     puntoscomputadora = 0;
 const puntajeAmbos = document.querySelectorAll('small');
